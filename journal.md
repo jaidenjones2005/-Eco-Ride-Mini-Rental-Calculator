@@ -8,3 +8,7 @@ a value. I also had to use int.parse() to convert the input from a
 String into an integer before doing the calculation. I understand the
 purpose of null safety, but I am still getting used to knowing when
 using ! is appropriate.
+
+## Phase 2: Vehicle Choice
+
+I used an if/else if/else structure to handle the vehicle choice. If the user enters 1, the program calculates the bike cost using the base rate and distance. If the user enters 2, it calculates the scooter cost and adds a service fee. I also added an else statement for any choice other than 1 or 2. I understand how the conditions work, but I am still wondering when a switch statement would be better than multiple if/else statements.

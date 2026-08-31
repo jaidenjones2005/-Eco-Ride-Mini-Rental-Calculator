@@ -2,11 +2,23 @@ import 'dart:io';
 
 void main() {
   const double baseRate = 5.0;
+  const double scooterFee = 2.0;
 
   print('Enter travel distance:');
   int distance = int.parse(stdin.readLineSync()!);
 
-  double cost = baseRate * distance;
+  print('Enter 1 for Bike or 2 for Scooter:');
+  int choice = int.parse(stdin.readLineSync()!);
 
-  print('Rental cost: \$${cost.toStringAsFixed(2)}');
+  double cost;
+
+  if (choice == 1) {
+    cost = baseRate * distance;
+    print('Bike rental cost: \$${cost.toStringAsFixed(2)}');
+  } else if (choice == 2) {
+    cost = (baseRate * distance) + scooterFee;
+    print('Scooter rental cost: \$${cost.toStringAsFixed(2)}');
+  } else {
+    print('Invalid vehicle choice.');
+  }
 }
