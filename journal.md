@@ -16,3 +16,7 @@ I used an if/else if/else structure to handle the vehicle choice. If the user en
 ## Phase 3: Continuous Loop & Exit Option
 
 I chose a do-while loop because I wanted the rental calculator to run at least one time before asking the user if they wanted to continue. After each calculation, the program asks the user to enter c to run another calculation. Any other input ends the loop. I think do-while makes sense here, but I am still learning when it is better to use a regular while loop instead.
+
+## Phase 4: Error Handling
+
+I placed the try/catch block around the parts of the program that read and convert the user input. I was mainly trying to catch errors caused by entering text instead of numbers, because int.parse() will fail if the input cannot be converted to an integer. The catch block displays a friendly error message instead of letting the program crash. I am still learning when it is better to catch a specific exception instead of using a general catch.

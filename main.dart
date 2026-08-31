@@ -7,22 +7,26 @@ void main() {
   String continueChoice;
 
   do {
-    print('Enter travel distance:');
-    int distance = int.parse(stdin.readLineSync()!);
+    try {
+      print('Enter travel distance:');
+      int distance = int.parse(stdin.readLineSync()!);
 
-    print('Enter 1 for Bike or 2 for Scooter:');
-    int choice = int.parse(stdin.readLineSync()!);
+      print('Enter 1 for Bike or 2 for Scooter:');
+      int choice = int.parse(stdin.readLineSync()!);
 
-    double cost;
+      double cost;
 
-    if (choice == 1) {
-      cost = baseRate * distance;
-      print('Bike rental cost: \$${cost.toStringAsFixed(2)}');
-    } else if (choice == 2) {
-      cost = (baseRate * distance) + scooterFee;
-      print('Scooter rental cost: \$${cost.toStringAsFixed(2)}');
-    } else {
-      print('Invalid vehicle choice.');
+      if (choice == 1) {
+        cost = baseRate * distance;
+        print('Bike rental cost: \$${cost.toStringAsFixed(2)}');
+      } else if (choice == 2) {
+        cost = (baseRate * distance) + scooterFee;
+        print('Scooter rental cost: \$${cost.toStringAsFixed(2)}');
+      } else {
+        print('Invalid vehicle choice.');
+      }
+    } catch (e) {
+      print('Invalid input. Please enter numbers only.');
     }
 
     print('Enter c to continue or anything else to exit:');
