@@ -12,3 +12,7 @@ using ! is appropriate.
 ## Phase 2: Vehicle Choice
 
 I used an if/else if/else structure to handle the vehicle choice. If the user enters 1, the program calculates the bike cost using the base rate and distance. If the user enters 2, it calculates the scooter cost and adds a service fee. I also added an else statement for any choice other than 1 or 2. I understand how the conditions work, but I am still wondering when a switch statement would be better than multiple if/else statements.
+
+## Phase 3: Continuous Loop & Exit Option
+
+I chose a do-while loop because I wanted the rental calculator to run at least one time before asking the user if they wanted to continue. After each calculation, the program asks the user to enter c to run another calculation. Any other input ends the loop. I think do-while makes sense here, but I am still learning when it is better to use a regular while loop instead.
